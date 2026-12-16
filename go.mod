@@ -225,4 +225,4 @@ require (
 	tags.cncf.io/container-device-interface v1.1.0 // indirect
 )
 
-replace github.com/filipowm/go-unifi => github.com/AndekeX/go-unifi v1.9.4-0.20261216011221-6f8400853888
+replace github.com/filipowm/go-unifi => github.com/AndekeX/go-unifi v1.9.4-0.20261216115627-0c2fa019a2d6
